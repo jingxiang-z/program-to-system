@@ -1,8 +1,6 @@
 # Examples
 
-This directory contains focused, runnable exercises that reveal system behavior. Each
-chapter has one core example and may add practice examples when a separate mechanism
-needs its own treatment. A chapter must not contain more than three examples.
+This directory contains focused, runnable exercises that reveal system behavior. Each chapter has one core example and may add practice examples when a separate mechanism needs its own treatment. A chapter must not contain more than three examples.
 
 ## Organization
 
@@ -20,10 +18,7 @@ examples/
 └── 07-distributed/
 ```
 
-Each example directory contains a `README.md` that defines its goal, requirements,
-observations, tests, and completion criteria. Use [`_template/`](_template/) when
-adding an example. Continuous implementations that span chapters belong in
-[`capstone/`](../capstone/).
+Each example directory contains a `README.md` that defines its goal, requirements, observations, tests, and completion criteria. Use [`_template/`](_template/) when adding an example. Continuous implementations that span chapters belong in [`capstone/`](../capstone/).
 
 ## Example Plan
 

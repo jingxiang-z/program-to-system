@@ -6,8 +6,7 @@
 
 ## Goal
 
-Measure how allocation, first access, and access order affect mappings, page faults,
-resident memory, and execution time.
+Measure how allocation, first access, and access order affect mappings, page faults, resident memory, and execution time.
 
 ## Learning Outcomes
 
@@ -24,9 +23,7 @@ resident memory, and execution time.
 
 ## Observe
 
-Predict when resident memory and minor page faults will increase. Record the page size,
-region size, mapping, fault counts, resident memory, and repeated measurements for each
-access pattern. Treat timing as environment-specific evidence rather than fixed output.
+Predict when resident memory and minor page faults will increase. Record the page size, region size, mapping, fault counts, resident memory, and repeated measurements for each access pattern. Treat timing as environment-specific evidence rather than fixed output.
 
 ## Tests
 

@@ -6,8 +6,7 @@
 
 ## Goal
 
-Replicate a versioned value from one fixed leader to two followers and explain what
-different acknowledgment policies guarantee during delays and failures.
+Replicate a versioned value from one fixed leader to two followers and explain what different acknowledgment policies guarantee during delays and failures.
 
 ## Learning Outcomes
 
@@ -18,8 +17,7 @@ different acknowledgment policies guarantee during delays and failures.
 ## Requirements
 
 - Model one fixed leader, two followers, versioned writes, and readable node state.
-- Use an injectable in-process transport that can delay, drop, duplicate, and reorder
-  selected messages deterministically.
+- Use an injectable in-process transport that can delay, drop, duplicate, and reorder selected messages deterministically.
 - Support documented acknowledgment policies and per-operation timeouts.
 - Stop and restart a follower, then bring it to the leader's committed state.
 - Record an event history suitable for a sequence diagram.
@@ -27,9 +25,7 @@ different acknowledgment policies guarantee during delays and failures.
 
 ## Observe
 
-Before each scenario, predict whether the client receives an acknowledgment and which
-nodes can contain the value. Record the fault schedule, event history, client result,
-node states before recovery, and final state after catch-up.
+Before each scenario, predict whether the client receives an acknowledgment and which nodes can contain the value. Record the fault schedule, event history, client result, node states before recovery, and final state after catch-up.
 
 ## Tests
 

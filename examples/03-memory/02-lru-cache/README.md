@@ -24,8 +24,7 @@ Build a fixed-capacity cache with deterministic least-recently-used eviction.
 
 ## Observe
 
-Before implementing, draw the map and list state for a sequence containing insertion,
-access, update, and eviction. Compare the predicted order with test-visible state.
+Before implementing, draw the map and list state for a sequence containing insertion, access, update, and eviction. Compare the predicted order with test-visible state.
 
 ## Tests
 

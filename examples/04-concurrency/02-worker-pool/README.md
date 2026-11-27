@@ -6,8 +6,7 @@
 
 ## Goal
 
-Build a bounded pool that processes independent jobs concurrently and shuts down
-without leaking workers or blocking callers.
+Build a bounded pool that processes independent jobs concurrently and shuts down without leaking workers or blocking callers.
 
 ## Learning Outcomes
 
@@ -25,9 +24,7 @@ without leaking workers or blocking callers.
 
 ## Observe
 
-Predict job completion order with one worker and with several workers. Record active
-worker counts, queue saturation, cancellation behavior, and shutdown. Do not infer
-correctness from output ordering alone.
+Predict job completion order with one worker and with several workers. Record active worker counts, queue saturation, cancellation behavior, and shutdown. Do not infer correctness from output ordering alone.
 
 ## Tests
 

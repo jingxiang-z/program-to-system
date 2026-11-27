@@ -6,8 +6,7 @@
 
 ## Goal
 
-Build a small supervisor that starts a child program, observes its lifecycle,
-communicates with it, and reliably reclaims it.
+Build a small supervisor that starts a child program, observes its lifecycle, communicates with it, and reliably reclaims it.
 
 ## Learning Outcomes
 
@@ -25,9 +24,7 @@ communicates with it, and reliably reclaims it.
 
 ## Observe
 
-Before running, predict which process owns each pipe endpoint after creation. Record
-the process tree, state changes, system-call trace, exit status, and the behavior of a
-cooperative and an uncooperative child.
+Before running, predict which process owns each pipe endpoint after creation. Record the process tree, state changes, system-call trace, exit status, and the behavior of a cooperative and an uncooperative child.
 
 ## Tests
 

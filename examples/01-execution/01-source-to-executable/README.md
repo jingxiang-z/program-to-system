@@ -6,8 +6,7 @@
 
 ## Goal
 
-Follow a small multi-file program from source code to an executable and connect each
-generated artifact to compilation, assembly, and linking.
+Follow a small multi-file program from source code to an executable and connect each generated artifact to compilation, assembly, and linking.
 
 ## Learning Outcomes
 
@@ -24,10 +23,7 @@ generated artifact to compilation, assembly, and linking.
 
 ## Observe
 
-Before building, predict which file will define and reference each external symbol.
-Record compiler and inspection-tool versions, complete commands, relevant output, and
-a diagram of the artifacts produced. Provide Linux and macOS command equivalents where
-the binary formats or tools differ.
+Before building, predict which file will define and reference each external symbol. Record compiler and inspection-tool versions, complete commands, relevant output, and a diagram of the artifacts produced. Provide Linux and macOS command equivalents where the binary formats or tools differ.
 
 ## Tests
 

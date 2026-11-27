@@ -1,9 +1,6 @@
 # Examples
 
-These examples accompany the seven chapters. Each chapter has one core example and may
-include practice examples when a distinct mechanism needs separate treatment, with no
-more than three examples per chapter. Every example defines observable behavior,
-requirements, tests, and completion criteria in the style of a small systems exercise.
+These examples accompany the seven chapters. Each chapter has one core example and may include practice examples when a distinct mechanism needs separate treatment, with no more than three examples per chapter. Every example defines observable behavior, requirements, tests, and completion criteria in the style of a small systems exercise.
 
 ## Example Index
 

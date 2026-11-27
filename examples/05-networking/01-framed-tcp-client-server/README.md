@@ -6,8 +6,7 @@
 
 ## Goal
 
-Design a small framed protocol that remains correct when TCP divides or combines bytes
-differently from the sender's write calls.
+Design a small framed protocol that remains correct when TCP divides or combines bytes differently from the sender's write calls.
 
 ## Learning Outcomes
 
@@ -19,15 +18,12 @@ differently from the sender's write calls.
 
 - Define a documented request and response frame with explicit size limits.
 - Implement a client and concurrent server using exact-read or buffered parsing logic.
-- Handle fragmented frames, multiple frames in one read, malformed lengths, EOF, and
-  timeouts.
+- Handle fragmented frames, multiple frames in one read, malformed lengths, EOF, and timeouts.
 - Shut down without abandoning active connections indefinitely.
 
 ## Observe
 
-Predict how a frame will be parsed when sent one byte at a time. Record client/server
-logs and a local packet capture for one connection. Treat packet boundaries as
-observations, never as protocol guarantees.
+Predict how a frame will be parsed when sent one byte at a time. Record client/server logs and a local packet capture for one connection. Treat packet boundaries as observations, never as protocol guarantees.
 
 ## Tests
 

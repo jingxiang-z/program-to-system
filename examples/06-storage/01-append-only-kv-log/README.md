@@ -6,8 +6,7 @@
 
 ## Goal
 
-Build a small append-only key-value log with an explicit durability contract and
-well-defined recovery from an incomplete final record.
+Build a small append-only key-value log with an explicit durability contract and well-defined recovery from an incomplete final record.
 
 ## Learning Outcomes
 
@@ -25,9 +24,7 @@ well-defined recovery from an incomplete final record.
 
 ## Observe
 
-Before injecting faults, predict which operations should survive each interruption.
-Record the on-disk bytes, synchronization policy, file state at the fault point, replay
-decision, and recovered key-value state.
+Before injecting faults, predict which operations should survive each interruption. Record the on-disk bytes, synchronization policy, file state at the fault point, replay decision, and recovered key-value state.
 
 ## Tests
 

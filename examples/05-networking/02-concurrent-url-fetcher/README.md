@@ -6,8 +6,7 @@
 
 ## Goal
 
-Fetch a collection of URLs with bounded concurrency, cancellation, timeouts, and
-independent error reporting.
+Fetch a collection of URLs with bounded concurrency, cancellation, timeouts, and independent error reporting.
 
 ## Learning Outcomes
 
@@ -25,9 +24,7 @@ independent error reporting.
 
 ## Observe
 
-Use only a local test server. Predict which requests can overlap, then record active
-request counts, completion order, timeout behavior, and the separately ordered result
-collection.
+Use only a local test server. Predict which requests can overlap, then record active request counts, completion order, timeout behavior, and the separately ordered result collection.
 
 ## Tests
 

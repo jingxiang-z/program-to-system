@@ -6,8 +6,7 @@
 
 ## Goal
 
-Reproduce incorrect shared-state behavior, detect its cause, and compare correct
-synchronization strategies.
+Reproduce incorrect shared-state behavior, detect its cause, and compare correct synchronization strategies.
 
 ## Learning Outcomes
 
@@ -25,10 +24,7 @@ synchronization strategies.
 
 ## Observe
 
-Predict the correct final state and which operations must be indivisible. Record one
-incorrect result, the race-detector report, results after each fix, and benchmark
-conditions. Explain why an atomic counter cannot replace a lock around a multi-field
-invariant.
+Predict the correct final state and which operations must be indivisible. Record one incorrect result, the race-detector report, results after each fix, and benchmark conditions. Explain why an atomic counter cannot replace a lock around a multi-field invariant.
 
 ## Tests
 

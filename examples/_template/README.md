@@ -21,14 +21,11 @@ State the system question that the example makes observable.
 
 ## Observe
 
-Document the environment, complete commands, expected output, and which evidence the
-learner should record. Include a prediction to make before running the example.
+Document the environment, complete commands, expected output, and which evidence the learner should record. Include a prediction to make before running the example.
 
 ## Tests
 
-List deterministic correctness, boundary, and failure cases. Avoid public network
-services and timing-dependent sleeps when a local fixture or injected dependency can
-be used instead.
+List deterministic correctness, boundary, and failure cases. Avoid public network services and timing-dependent sleeps when a local fixture or injected dependency can be used instead.
 
 ## Done When
 

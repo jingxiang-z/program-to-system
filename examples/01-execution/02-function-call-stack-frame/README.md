@@ -6,8 +6,7 @@
 
 ## Goal
 
-Pause a program inside a function call and connect source-level arguments and local
-variables to instructions, registers, and stack memory.
+Pause a program inside a function call and connect source-level arguments and local variables to instructions, registers, and stack memory.
 
 ## Learning Outcomes
 
@@ -18,15 +17,12 @@ variables to instructions, registers, and stack memory.
 ## Requirements
 
 - Use a small call chain with arguments, local variables, and a return value.
-- Provide debugger commands for breakpoints, stepping, registers, stack memory, and
-  backtraces.
+- Provide debugger commands for breakpoints, stepping, registers, stack memory, and backtraces.
 - Compare the call at no optimization and at one optimized level.
 
 ## Observe
 
-Predict which values will remain in registers and which will appear on the stack.
-Record the relevant disassembly, register values, backtrace, and stack locations. Note
-that exact addresses vary between runs.
+Predict which values will remain in registers and which will appear on the stack. Record the relevant disassembly, register values, backtrace, and stack locations. Note that exact addresses vary between runs.
 
 ## Tests
 
