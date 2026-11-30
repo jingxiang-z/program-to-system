@@ -6,7 +6,7 @@ These examples accompany the seven chapters. Each chapter has one core example a
 
 | Chapter | Core example | Practice example | Language |
 | --- | --- | --- | --- |
-| [01 Execution](https://github.com/jingxiang-z/program-to-system/tree/main/examples/01-execution) | Source to Executable | Function Call and Stack Frame | C |
+| [01 Execution](https://github.com/jingxiang-z/program-to-system/tree/main/examples/01-execution) | Source to Executable (used throughout Chapter 1) | — | C |
 | [02 Processes](https://github.com/jingxiang-z/program-to-system/tree/main/examples/02-processes) | Process Supervisor | — | C |
 | [03 Memory](https://github.com/jingxiang-z/program-to-system/tree/main/examples/03-memory) | Memory Access Profiler | LRU Cache | C, Go |
 | [04 Concurrency](https://github.com/jingxiang-z/program-to-system/tree/main/examples/04-concurrency) | Race to Correctness | Worker Pool | Go |
@@ -17,7 +17,7 @@ These examples accompany the seven chapters. Each chapter has one core example a
 ## How to Use the Examples
 
 1. Read the goal and predict the result before running the core example.
-2. Implement or complete the requirements and run the automated tests.
+2. Build the provided implementation, or complete the planned requirements, and run its checks.
 3. Save the relevant evidence and write an initial explanation.
 4. Revisit the evidence after studying the mechanism.
 5. Complete practice examples when additional implementation experience is useful.

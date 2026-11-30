@@ -1,14 +1,5 @@
 # 01 Execution Examples
 
-## Core Question
+The [Chapter 1 walkthrough](../../docs/01-execution/index.md) uses one example: [Source to Executable](01-source-to-executable/). All four lessons follow the same small program as you build it, inspect its instructions, follow a function call, and observe startup and exit.
 
-How does source code become executing machine instructions?
-
-## Examples
-
-| Example | Type | Language | Focus |
-| --- | --- | --- | --- |
-| [Source to Executable](01-source-to-executable/) | Core | C | Compilation, assembly, object files, linking, symbols, and sections |
-| [Function Call and Stack Frame](02-function-call-stack-frame/) | Practice | C | Calling conventions, registers, stack frames, and debugger inspection |
-
-Complete the core example before the chapter. Use the practice example after studying function calls and application binary interfaces.
+Start with the example's README to run the program, then follow the chapter lessons for the explanation of each step.

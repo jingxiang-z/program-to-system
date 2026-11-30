@@ -1,38 +1,45 @@
 # Source to Executable
 
-> **Status:** Planned  
-> **Type:** Core  
-> **Language:** C
+This is the one example used throughout [Chapter 1](../../../docs/01-execution/index.md). It calls a function in another file, prints `result=42`, and exits successfully.
 
-## Goal
+## Run It
 
-Follow a small multi-file program from source code to an executable and connect each generated artifact to compilation, assembly, and linking.
+From the repository root:
 
-## Learning Outcomes
+```bash
+cd examples/01-execution/01-source-to-executable
+make run
+```
 
-- Distinguish source, preprocessed source, assembly, object, and executable files.
-- Identify code, data, symbols, relocations, and dynamic dependencies.
-- Explain which errors are detected during compilation and which appear during linking.
+Expected program output:
 
-## Requirements
+```text
+result=42
+```
 
-- Provide a program split across at least two source files and one header.
-- Generate the intermediate compiler artifacts without replacing the normal build.
-- Inspect symbols, sections, relocations, and shared-library dependencies.
-- Compare debug and optimized builds and record at least one meaningful difference.
+You need Linux x86-64, GCC, and Make. The chapter's inspection commands also use GNU binutils (`nm`, `objdump`, and `readelf`). A debugger is not required.
 
-## Observe
+## The Three Source Files
 
-Before building, predict which file will define and reference each external symbol. Record compiler and inspection-tool versions, complete commands, relevant output, and a diagram of the artifacts produced. Provide Linux and macOS command equivalents where the binary formats or tools differ.
+| File | Purpose |
+| --- | --- |
+| `main.c` | Calls `add_with_bias(20, 15)` and prints the result |
+| `math.c` | Defines the function and the fixed `bias` of 7 |
+| `math.h` | Declares the shared function and variable |
 
-## Tests
+The Makefile compiles the two `.c` files into `build/main.o` and `build/math.o`, then links them into `build/program`.
 
-- Build and run the debug and optimized executables.
-- Introduce an undefined symbol and verify that the failure occurs while linking.
-- Change one source file and identify which artifacts must be rebuilt.
+## Follow the Walkthrough
 
-## Done When
+Start with [Build a Program](../../../docs/01-execution/01-source-to-executable.md). It explains the source and shows the individual compiler commands. Continue through the next three lessons in the same directory, using the same executable.
 
-- The program builds and runs from documented commands.
-- Every inspected symbol can be connected to its source definition or reference.
-- The learner can explain the role of every generated artifact.
+## Useful Commands
+
+| Command | Purpose |
+| --- | --- |
+| `make run` | Build and run the program |
+| `make inspect` | Show the names referenced by `main.o` and the instructions for `add_with_bias` |
+| `make check` | Check the result and confirm that linking without the function definition fails |
+| `make clean` | Remove the generated `build/` directory |
+
+These commands are shortcuts. The walkthrough introduces the underlying tools one at a time and explains what to notice in their output.
