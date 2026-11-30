@@ -19,7 +19,18 @@ export default defineConfig({
       {
         text: 'Learning Path',
         items: [
-          { text: '01 Execution', link: '/01-execution/' },
+          {
+            text: '01 Execution',
+            link: '/01-execution/',
+            collapsed: false,
+            items: [
+              { text: '1. Build a Program', link: '/01-execution/01-source-to-executable' },
+              { text: '2. Read Its Instructions', link: '/01-execution/02-instructions-and-control-flow' },
+              { text: '3. Follow a Function Call', link: '/01-execution/03-function-calls-and-abi' },
+              { text: '4. Run and Exit', link: '/01-execution/04-loading-and-runtime' },
+              { text: 'References', link: '/01-execution/references' }
+            ]
+          },
           { text: '02 Processes', link: '/02-processes/' },
           { text: '03 Memory', link: '/03-memory/' },
           { text: '04 Concurrency', link: '/04-concurrency/' },

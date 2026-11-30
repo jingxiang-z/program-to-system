@@ -24,7 +24,7 @@ Follow the chapters in order when possible. Each chapter can stand on its own, b
 
 | Chapter | Topics | Goal | Status |
 | --- | --- | --- | --- |
-| [01 Execution](docs/01-execution/) | Compilation, linking, loading, and instruction execution | Understand how source code becomes a running program | 🚧 |
+| [01 Execution](docs/01-execution/) | Compilation, linking, loading, and instruction execution | Understand how source code becomes a running program | ✅ |
 | [02 Processes](docs/02-processes/) | Processes, threads, scheduling, and system calls | Understand how an operating system manages execution contexts | 🚧 |
 | [03 Memory](docs/03-memory/) | Address spaces, virtual memory, and caches | Understand how data moves through the memory hierarchy | 🚧 |
 | [04 Concurrency](docs/04-concurrency/) | Synchronization, communication, races, and deadlocks | Reason about the correctness and performance of concurrent programs | 🚧 |

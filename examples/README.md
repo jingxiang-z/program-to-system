@@ -25,7 +25,6 @@ Each example directory contains a `README.md` that defines its goal, requirement
 | Chapter | Example | Type | Language |
 | --- | --- | --- | --- |
 | 01 Execution | [Source to Executable](01-execution/01-source-to-executable/) | Core | C |
-| 01 Execution | [Function Call and Stack Frame](01-execution/02-function-call-stack-frame/) | Practice | C |
 | 02 Processes | [Process Supervisor](02-processes/01-process-supervisor/) | Core | C |
 | 03 Memory | [Memory Access Profiler](03-memory/01-memory-access-profiler/) | Core | C |
 | 03 Memory | [LRU Cache](03-memory/02-lru-cache/) | Practice | Go |
