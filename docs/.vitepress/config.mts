@@ -31,7 +31,19 @@ export default defineConfig({
               { text: 'References', link: '/01-execution/references' }
             ]
           },
-          { text: '02 Processes', link: '/02-processes/' },
+          {
+            text: '02 Processes',
+            link: '/02-processes/',
+            collapsed: false,
+            items: [
+              { text: '1. Meet a Running Process', link: '/02-processes/01-process-model' },
+              { text: '2. Create and Finish a Child', link: '/02-processes/02-process-lifecycle' },
+              { text: "3. Collect the Child's Output", link: '/02-processes/03-process-communication' },
+              { text: '4. Ask the Operating System', link: '/02-processes/04-system-calls' },
+              { text: '5. Compare Processes with Threads', link: '/02-processes/05-threads-and-scheduling' },
+              { text: 'References', link: '/02-processes/references' }
+            ]
+          },
           { text: '03 Memory', link: '/03-memory/' },
           { text: '04 Concurrency', link: '/04-concurrency/' },
           { text: '05 Networking', link: '/05-networking/' },
