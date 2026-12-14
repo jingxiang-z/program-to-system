@@ -7,7 +7,7 @@ These examples accompany the seven chapters. Each chapter has one core example a
 | Chapter | Core example | Practice example | Language |
 | --- | --- | --- | --- |
 | [01 Execution](https://github.com/jingxiang-z/program-to-system/tree/main/examples/01-execution) | Source to Executable (used throughout Chapter 1) | — | C |
-| [02 Processes](https://github.com/jingxiang-z/program-to-system/tree/main/examples/02-processes) | Process Supervisor | — | C |
+| [02 Processes](https://github.com/jingxiang-z/program-to-system/tree/main/examples/02-processes) | Process Supervisor (launcher starter) | Thread Counter | C |
 | [03 Memory](https://github.com/jingxiang-z/program-to-system/tree/main/examples/03-memory) | Memory Access Profiler | LRU Cache | C, Go |
 | [04 Concurrency](https://github.com/jingxiang-z/program-to-system/tree/main/examples/04-concurrency) | Race to Correctness | Worker Pool | Go |
 | [05 Networking](https://github.com/jingxiang-z/program-to-system/tree/main/examples/05-networking) | Framed TCP Client/Server | Concurrent URL Fetcher | Go |
